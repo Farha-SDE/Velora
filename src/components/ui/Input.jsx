@@ -1,7 +1,7 @@
 function Input ({
     label,
     error,
-    clasName = "",
+    className = "",
     ...props
 }){
     return (
