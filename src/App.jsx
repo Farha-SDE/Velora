@@ -1,6 +1,7 @@
 import AppRoutes from "./routes/appRoutes";
 
-function App(){
+function 
+App(){
   return <AppRoutes/>
 }
 

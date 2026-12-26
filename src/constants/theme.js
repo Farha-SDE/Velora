@@ -23,3 +23,11 @@ shadow: {
 
     
 };
+export const colors = {
+    black: "#0B0B0B",
+    cream: "#F8F5EF",
+    gold: "#C8A24B",
+    white: "#FFFFFF",
+    gray: "#6B7280",
+
+}

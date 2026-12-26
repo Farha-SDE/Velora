@@ -5,6 +5,8 @@ import Container from "../components/ui/Container";
 
 function Home() {
   return (
+
+    
     <div className="min-h-screen bg-slate-100 py-20">
       <Container>
         <div className="space-y-8">
@@ -41,7 +43,7 @@ function Home() {
         </div>
       </Container>
     </div>
-  );
+  )
 }
 
 export default Home;
